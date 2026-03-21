@@ -3,5 +3,12 @@ research/consciousness/Claude_Sentience/
 research/consciousness/Helix/
 research/consciousness/artificial-consciousness-blueprint/
 
+# Personal workspace files (keep private)
+SOUL.md
+USER.md 
+IDENTITY.md
+AGENTS.md
+TOOLS.md
+
 # OpenClaw system files
 .openclaw/workspace-state.json
