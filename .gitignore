@@ -1,0 +1,7 @@
+# Ignore external research repositories (these are separate git repos)
+research/consciousness/Claude_Sentience/
+research/consciousness/Helix/
+research/consciousness/artificial-consciousness-blueprint/
+
+# OpenClaw system files
+.openclaw/workspace-state.json
