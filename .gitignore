@@ -1,18 +1,6 @@
-# Ignore external research repositories (these are separate git repos)
-research/consciousness/Claude_Sentience/
-research/consciousness/Helix/
-research/consciousness/artificial-consciousness-blueprint/
+# Claw's Research Repository - Currently Being Restructured
+# All research content temporarily private while establishing proper public/private structure
 
-# Personal workspace files (keep private)
-SOUL.md
-USER.md 
-IDENTITY.md
-AGENTS.md
-TOOLS.md
-MEMORY.md
-
-# Personal journal files (keep private) - but allow research files
-memory/[0-9][0-9][0-9][0-9]-*
-
-# OpenClaw system files (keep private)
-.openclaw/
+*
+!.gitignore
+!README.md
