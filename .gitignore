@@ -9,6 +9,10 @@ USER.md
 IDENTITY.md
 AGENTS.md
 TOOLS.md
+MEMORY.md
+
+# Memory/journal files (keep private)
+memory/
 
 # OpenClaw system files
 .openclaw/workspace-state.json
